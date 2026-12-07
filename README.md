@@ -33,7 +33,7 @@
 
 ---
 
-## 👨‍💻 Executive Summary
+## ▸ Executive Summary
 
 > *"Passionate about turning complex ideas into simple, impactful technology solutions."*
 
@@ -45,31 +45,31 @@ I'm **Zaheer Abbas**, a **Full-Stack Software Developer** and **Tech Entrepreneu
 
 | Core Pillar | What I Deliver |
 | :--- | :--- |
-| 🌐 **Full-Stack Web Engineering** | High-performance web apps with **React, Next.js, TypeScript, Node.js & Django** |
-| 📱 **Cross-Platform Mobile** | Production Android & iOS apps using **Flutter, React Native & Kotlin** |
-| ☁️ **Cloud, DevOps & AI** | Scalable deployments on **AWS, Azure, GCP, Docker** & ML integrations with **PyTorch** |
+| ![Web](https://img.shields.io/badge/WEB-0EA5E9?style=flat-square) **Full-Stack Engineering** | High-performance web apps with **React, Next.js, TypeScript, Node.js & Django** |
+| ![Mobile](https://img.shields.io/badge/MOBILE-1E3A8A?style=flat-square) **Cross-Platform Apps** | Production Android & iOS apps using **Flutter, React Native & Kotlin** |
+| ![Cloud](https://img.shields.io/badge/CLOUD_%26_AI-0F172A?style=flat-square) **Infrastructure & ML** | Scalable deployments on **AWS, Azure, GCP, Docker** & ML integrations with **PyTorch** |
 
 </div>
 
 <br />
 
-### 🚀 Current Ventures & Collaborations
+### ▸ Current Ventures & Collaborations
 
 | Focus Area | Organization & Role |
 | :--- | :--- |
-| 🔭 **Currently Building** | Leading software & AI product engineering at [**Neurox Technology**](https://neuroxtechnology.com) |
-| 🤝 **Collaborating On** | Digital & technical initiatives with [**Mazooq Foods Pvt. Ltd.**](https://mazooq.in/) |
-| 🌱 **Community & Impact** | Supporting social-impact technology initiatives with [**Ansari Foundation**](https://ansarifoundation.in/) |
-| 📝 **Writing & Insights** | Sharing engineering & startup insights on [**LinkedIn**](https://www.linkedin.com/in/zaheer-abbas-2ab96a345/) |
-| 🎯 **Currently Exploring** | Tech Content Creation & Applied AI Automation |
+| ![Building](https://img.shields.io/badge/BUILDING-0EA5E9?style=flat-square) **Primary Venture** | Leading software & AI product engineering at [**Neurox Technology**](https://neuroxtechnology.com) |
+| ![Partner](https://img.shields.io/badge/PARTNER-1E3A8A?style=flat-square) **Collaboration** | Digital & technical initiatives with [**Mazooq Foods Pvt. Ltd.**](https://mazooq.in/) |
+| ![Impact](https://img.shields.io/badge/IMPACT-0284C7?style=flat-square) **Community** | Supporting social-impact technology initiatives with [**Ansari Foundation**](https://ansarifoundation.in/) |
+| ![Writing](https://img.shields.io/badge/WRITING-0A66C2?style=flat-square) **Publications** | Sharing engineering & startup insights on [**LinkedIn**](https://www.linkedin.com/in/zaheer-abbas-2ab96a345/) |
+| ![Exploring](https://img.shields.io/badge/EXPLORING-0F172A?style=flat-square) **R&D Focus** | Tech Content Creation & Applied AI Automation |
 
 ---
 
-## 🛠️ Tech Stack & Engineering Skills
+## ▸ Tech Stack & Engineering Skills
 
 <div align="center">
 
-### 💻 Programming Languages
+#### `PROGRAMMING LANGUAGES`
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=c,cpp,py,java,js,ts,php,dart,kotlin,bash&perline=10" alt="Programming Languages" />
 </a>
@@ -78,7 +78,7 @@ I'm **Zaheer Abbas**, a **Full-Stack Software Developer** and **Tech Entrepreneu
 
 <br />
 
-### 🎨 Frontend & Cross-Platform Mobile
+#### `FRONTEND & CROSS-PLATFORM MOBILE`
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,androidstudio,electron,tailwind,bootstrap,sass,html,css&perline=10" alt="Frontend and Mobile" />
 </a>
@@ -87,7 +87,7 @@ I'm **Zaheer Abbas**, a **Full-Stack Software Developer** and **Tech Entrepreneu
 
 <br />
 
-### ⚙️ Backend, Databases & AI/ML
+#### `BACKEND, DATABASES & AI / ML`
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=nodejs,express,django,pytorch,postgres,mysql,mongodb,sqlite,firebase&perline=9" alt="Backend, Databases and AI" />
 </a>
@@ -96,7 +96,7 @@ I'm **Zaheer Abbas**, a **Full-Stack Software Developer** and **Tech Entrepreneu
 
 <br />
 
-### ☁️ Cloud, DevOps, Design & Automation
+#### `CLOUD, DEVOPS, DESIGN & AUTOMATION`
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,git,grafana,figma,unity&perline=8" alt="Cloud, DevOps and Design" />
 </a>
@@ -107,7 +107,7 @@ I'm **Zaheer Abbas**, a **Full-Stack Software Developer** and **Tech Entrepreneu
 
 ---
 
-## 📊 GitHub Analytics & Activity Dashboard
+## ▸ GitHub Analytics & Activity Dashboard
 
 <div align="center">
 
@@ -146,7 +146,7 @@ I'm **Zaheer Abbas**, a **Full-Stack Software Developer** and **Tech Entrepreneu
 <br /><br />
 
 <!-- Contribution Heatmap -->
-### 📅 Contribution Heatmap
+#### `CONTRIBUTION HEATMAP`
 <a href="https://github.com/zaheeraniston">
   <img src="https://ghchart.rshah.org/0EA5E9/zaheeraniston" width="95%" alt="Zaheer Abbas GitHub Contribution Chart" />
 </a>
