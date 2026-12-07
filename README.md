@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210&section=header&text=Zaheer%20Abbas&fontSize=52&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Tech%20Entrepreneur%20%7C%20AI%20%26%20Innovation%20Enthusiast&descAlignY=62&descSize=16" width="100%" alt="Zaheer Abbas Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=210&section=header&text=Zaheer%20Abbas&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Developer%20%7C%20Tech%20Entrepreneur%20%7C%20AI%20Enthusiast&descAlignY=62&descSize=16" width="100%" alt="Zaheer Abbas Header" />
 </div>
 
 <!-- Animated Typing Subheader -->
